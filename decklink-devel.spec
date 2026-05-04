@@ -1,5 +1,5 @@
 Name:           decklink-devel
-Version:        14.4
+Version:        16.0
 Release:        1%{?dist}
 Summary:        Blackmagic Design DeckLink SDK
 License:        End User License Agreement for the Software Development Kit
@@ -41,6 +41,9 @@ install -p -m 0644 Linux/include/* %{buildroot}%{_includedir}
 %doc Examples/
 
 %changelog
+* Mon May 04 2026 Simone Caronni <negativo17@gmail.com> - 16.0-1
+- Update to 16.0.
+
 * Thu Mar 13 2025 Simone Caronni <negativo17@gmail.com> - 14.4-1
 - Update to 14.4.
 
